@@ -1,0 +1,2 @@
+# Photocard Studio
+Static client-side news card editor. Open index.html in a browser. For Vercel, upload these files to a GitHub repository, import it in Vercel, select Other as framework preset, leave build command empty and use repository root as output. No API keys or backend required. Google Fonts requires internet for Hind Siliguri; fallback fonts are used otherwise. Uploaded images remain in browser memory. Browser testing is recommended before production.
