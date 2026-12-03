@@ -1,0 +1,1 @@
+Upload index.html and Openmed.svg to the repository root. Map geometry: Natural Earth public domain. Connections are illustrative.
